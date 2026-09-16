@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projects — Amritha M | Data Science, AI/ML &amp; Gen AI Builds</title>
-<meta name="description" content="Featured builds by Amritha M — Agentic Document Pipeline (LangGraph), RAG Q&amp;A Assistant, Brain Tumor CNN Classifier, and Employee Attrition Prediction.">
+<meta name="description" content="Featured builds by Amritha M — PDF Extraction &amp; RAG Pipeline, RAG Q&amp;A Assistant, Brain Tumor CNN Classifier, and Employee Attrition Prediction.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -49,31 +49,30 @@
     <!-- Filter Tabs -->
     <div class="filter-tabs">
       <button class="filter-btn active" data-filter="all">All Builds (4)</button>
-      <button class="filter-btn" data-filter="rag">AI &amp; LangGraph</button>
+      <button class="filter-btn" data-filter="rag">AI &amp; RAG</button>
       <button class="filter-btn" data-filter="ml">Data Science &amp; ML</button>
       <button class="filter-btn" data-filter="fullstack">Full Stack &amp; APIs</button>
     </div>
 
     <div class="projects-grid">
-      <!-- Project 1: Featuring LangGraph -->
+      <!-- Project 1: PDF Extractor -->
       <div class="project-card project" data-category="rag">
         <div>
           <div class="project-card-header">
-            <span class="project-badge">01 // Agentic RAG &amp; LangGraph</span>
+            <span class="project-badge">01 // RAG &amp; Document Extraction</span>
             <div class="project-links">
               <a class="git-link-btn" href="https://github.com/amrithamanikandan74/pdf-extractor" target="_blank" rel="noopener" title="View Code on GitHub">
                 <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
               </a>
             </div>
           </div>
-          <h3 class="project-card-title">PDF Extractor &amp; Agentic RAG</h3>
+          <h3 class="project-card-title">PDF Extractor &amp; RAG Pipeline</h3>
           <p class="project-card-desc">
-            Full-stack RAG pipeline built with LangGraph and FastAPI that extracts structured JSON schemas from complex PDFs. Coordinates interchangeable pgvector dense search and Elasticsearch BM25 retrieval, adding per-field confidence scoring and automated verification.
+            Full-stack RAG pipeline built with FastAPI that extracts structured JSON schemas from complex PDFs using Groq-hosted LLMs. Supports interchangeable pgvector dense search and Elasticsearch BM25 retrieval backends, with per-field confidence scoring and run comparison.
           </p>
         </div>
         <div class="project-card-tech">
-          <span class="tag highlight">LangGraph</span>
-          <span class="tag">FastAPI</span>
+          <span class="tag highlight">FastAPI</span>
           <span class="tag">pgvector</span>
           <span class="tag">Elasticsearch</span>
           <span class="tag">React</span>
@@ -95,7 +94,6 @@
         <div class="project-card-tech">
           <span class="tag">Python</span>
           <span class="tag">FAISS</span>
-          <span class="tag">LangGraph</span>
           <span class="tag">FLAN-T5</span>
           <span class="tag">Sentence Transformers</span>
         </div>
@@ -125,19 +123,25 @@
       <div class="project-card project" data-category="ml">
         <div>
           <div class="project-card-header">
-            <span class="project-badge">04 // Data Science &amp; ML</span>
+            <span class="project-badge">04 // Full-Stack HR Analytics</span>
+            <div class="project-links">
+              <a class="git-link-btn" href="https://github.com/amrithamanikandan74/HR-attrition-app" target="_blank" rel="noopener" title="View Code on GitHub">
+                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+            </div>
           </div>
           <h3 class="project-card-title">Employee Attrition Prediction</h3>
           <p class="project-card-desc">
-            A machine learning model that predicts employee turnover risk. Uses SMOTE synthetic oversampling to handle class imbalance in HR data and surfaces key organizational factors influencing resignation.
+            A full-stack HR analytics application with a FastAPI backend serving an XGBoost classifier that predicts employee attrition risk, trained with SMOTE oversampling to address severe class imbalance. Pairs the model with an interactive React and Recharts dashboard visualizing attrition trends by department, job role, and other workforce dimensions, plus a feature-importance view for model transparency.
           </p>
         </div>
         <div class="project-card-tech">
-          <span class="tag">Scikit-Learn</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">React</span>
+          <span class="tag">XGBoost</span>
           <span class="tag">SMOTE</span>
+          <span class="tag">Recharts</span>
           <span class="tag">Pandas</span>
-          <span class="tag">Random Forest</span>
-          <span class="tag">NumPy</span>
         </div>
       </div>
     </div>
