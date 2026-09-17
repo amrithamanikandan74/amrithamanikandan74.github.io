@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Projects — Amritha M | Data Science, AI/ML &amp; Gen AI Builds</title>
-<meta name="description" content="Featured builds by Amritha M — PDF Extraction &amp; RAG Pipeline, RAG Q&amp;A Assistant, Brain Tumor CNN Classifier, and Employee Attrition Prediction.">
+<meta name="description" content="Featured builds by Amritha M — PDF Extraction &amp; RAG Pipeline, Customer Support Resolution Agent, and Employee Attrition Prediction.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -48,7 +48,7 @@
     
     <!-- Filter Tabs -->
     <div class="filter-tabs">
-      <button class="filter-btn active" data-filter="all">All Builds (4)</button>
+      <button class="filter-btn active" data-filter="all">All Builds (3)</button>
       <button class="filter-btn" data-filter="rag">AI &amp; RAG</button>
       <button class="filter-btn" data-filter="ml">Data Science &amp; ML</button>
       <button class="filter-btn" data-filter="fullstack">Full Stack &amp; APIs</button>
@@ -84,18 +84,24 @@
       <div class="project-card project" data-category="rag">
         <div>
           <div class="project-card-header">
-            <span class="project-badge">02 // Vector Search &amp; Q&amp;A</span>
+            <span class="project-badge">02 // AI Customer Support</span>
+            <div class="project-links">
+              <a class="git-link-btn" href="https://github.com/amrithamanikandan74/customer_support_resolution_agent.git" target="_blank" rel="noopener" title="View Code on GitHub">
+                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+              </a>
+            </div>
           </div>
-          <h3 class="project-card-title">RAG PDF Question Answering</h3>
+          <h3 class="project-card-title">Customer Support Resolution Agent</h3>
           <p class="project-card-desc">
-            A semantic search assistant that indexes PDF documents into FAISS vector space and generates grounded natural language answers using HuggingFace FLAN-T5, avoiding hallucinations through chunk citation.
+            An AI customer support agent that resolves queries only when confident, and escalates to a human otherwise. Every reply is grounded in a knowledge base of 28 articles across 9 categories, retrieved through semantic search, and must pass a confidence threshold, similarity check, and keyword guardrail before generation. Streams responses live, supports multiple languages, and includes an ops dashboard tracking resolution rate and knowledge gaps.
           </p>
         </div>
         <div class="project-card-tech">
-          <span class="tag">Python</span>
-          <span class="tag">FAISS</span>
-          <span class="tag">FLAN-T5</span>
-          <span class="tag">Sentence Transformers</span>
+          <span class="tag highlight">FastAPI</span>
+          <span class="tag">ChromaDB</span>
+          <span class="tag">Gemini</span>
+          <span class="tag">React</span>
+          <span class="tag">Scikit-learn</span>
         </div>
       </div>
 
@@ -103,27 +109,7 @@
       <div class="project-card project" data-category="ml">
         <div>
           <div class="project-card-header">
-            <span class="project-badge">03 // Computer Vision</span>
-          </div>
-          <h3 class="project-card-title">Brain Tumor Diagnosis System</h3>
-          <p class="project-card-desc">
-            A clinical decision-support application with a Convolutional Neural Network (CNN) in TensorFlow/Keras classifying brain MRI scans with 90% accuracy, integrated with OpenCV image preprocessing and a Flask web interface.
-          </p>
-        </div>
-        <div class="project-card-tech">
-          <span class="tag">TensorFlow</span>
-          <span class="tag">Keras</span>
-          <span class="tag">OpenCV</span>
-          <span class="tag">Flask</span>
-          <span class="tag">CNN</span>
-        </div>
-      </div>
-
-      <!-- Project 4 -->
-      <div class="project-card project" data-category="ml">
-        <div>
-          <div class="project-card-header">
-            <span class="project-badge">04 // Full-Stack HR Analytics</span>
+            <span class="project-badge">03 // Full-Stack HR Analytics</span>
             <div class="project-links">
               <a class="git-link-btn" href="https://github.com/amrithamanikandan74/HR-attrition-app" target="_blank" rel="noopener" title="View Code on GitHub">
                 <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
