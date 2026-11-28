@@ -2,480 +2,446 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Amritha M — Data Science, AI/ML &amp; Gen AI Developer</title>
-<meta name="description" content="Portfolio of Amritha M — Data Science, AI/ML &amp; Gen AI Developer building production RAG pipelines, ML models, and full-stack APIs.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amritha M | AI/ML and Gen AI Developer</title>
+<meta name="description" content="Portfolio of Amritha M, an AI/ML graduate from Kerala who builds document search, RAG pipelines and machine learning tools. Looking for a junior AI/ML or Gen AI developer role.">
+<meta name="theme-color" content="#F1ECE2">
+<meta property="og:title" content="Amritha M | AI/ML and Gen AI Developer">
+<meta property="og:description" content="AI features you can check. Document extraction, a support assistant that knows when to hand over to a human, and an HR analytics tool.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  /* Set the theme and the js flag before first paint so nothing flashes. */
+  (function () {
+    var root = document.documentElement;
+    root.classList.add('js');
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved === 'dark' || saved === 'light') { root.setAttribute('data-theme', saved); }
+    } catch (e) {}
+  })();
+</script>
 <link rel="stylesheet" href="style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Amritha M",
+  "jobTitle": "AI/ML and Gen AI Developer",
+  "email": "mailto:amritha.manikandan74@gmail.com",
+  "address": { "@type": "PostalAddress", "addressLocality": "Palakkad", "addressRegion": "Kerala", "addressCountry": "IN" },
+  "alumniOf": "Sree Saraswathi Thyagaraja College, Pollachi",
+  "sameAs": [
+    "https://github.com/amrithamanikandan74",
+    "https://www.linkedin.com/in/amritha-manikandan"
+  ]
+}
+</script>
 </head>
+
 <body>
+<a class="skip" href="#work">Skip to my work</a>
 
-<header class="site">
-  <div class="wrap nav-row">
-    <a class="brand" href="#about">Amritha M</a>
-    
-    <div class="header-controls">
-      <div class="theme-picker" title="Toggle theme: Light Pink, Light Blue, or Dark">
-        <button type="button" class="theme-dot-btn pink active" data-theme="pink" title="Light Pink"></button>
-        <button type="button" class="theme-dot-btn blue" data-theme="blue" title="Light Blue"></button>
-        <button type="button" class="theme-dot-btn dark" data-theme="dark" title="Dark Mode"></button>
-      </div>
+<header class="bar" id="top">
+  <div class="wrap bar-row">
+    <a class="bar-name" href="#top" aria-label="Amritha M, back to top"><span class="am" aria-hidden="true">am</span> Amritha M</a>
 
-      <div class="status-badge" title="Palakkad, Kerala (GMT+5:30)">
-        <span class="status-dot"></span>
-        <span>Open to AI/ML &amp; Data Science Roles</span>
-      </div>
-
-      <button class="nav-toggle" aria-label="Toggle menu">☰</button>
-    </div>
-
-    <nav class="links">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-      <a class="nav-resume-btn" href="Amritha_M_Resume.pdf" target="_blank" rel="noopener">Resume / CV</a>
+    <nav class="bar-nav" id="nav" aria-label="Main">
+      <a href="#about" data-spy="about">About</a>
+      <a href="#experience" data-spy="experience">Experience</a>
+      <a href="#work" data-spy="work">Work</a>
+      <a href="#skills" data-spy="skills">Skills</a>
+      <a href="#contact" data-spy="contact">Contact</a>
     </nav>
+
+    <div class="bar-tools">
+      <button class="theme-btn" type="button" id="theme-btn" aria-label="Switch to dark theme">
+        <span class="theme-btn-text">Dark</span>
+      </button>
+      <a class="btn btn-solid btn-small" href="Amritha_M_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
   </div>
 </header>
 
 <main>
-  <!-- Front / Intro Section -->
-  <section class="front-intro wrap" id="top" style="border-top: none; padding-top: 56px;">
-    <div class="front-status-wrap">
-      <div class="front-status-pill">
-        <span class="dot"></span>
-        <span>Palakkad, Kerala &nbsp;·&nbsp; Open to Data Science, AI/ML &amp; Gen AI Roles</span>
+
+  <!-- ============ HERO ============ -->
+  <section class="landscape" aria-labelledby="hero-name">
+    <div class="mountain-scene" aria-hidden="true">
+      <span class="sky-disc"></span>
+      <span class="ridgeline"></span>
+    </div>
+    <div class="paddy-fields" aria-hidden="true"><canvas hidden></canvas></div>
+    <div class="wrap opening">
+      <div class="scene-controls">
+        <p class="location"><i></i> Palakkad, Kerala</p>
+        <button id="palakkad-view" type="button" role="switch" aria-checked="false" hidden><span class="switch-track" aria-hidden="true"></span>Palakkad view</button>
       </div>
-    </div>
-    
-    <h1 class="hero-name">Amritha M</h1>
-    <div class="front-title">Data Science, AI/ML &amp; Gen AI Developer</div>
-    
-    <p class="front-bio">
-      AI/ML graduate with 1+ year of internship experience building production RAG pipelines, LLM-powered features, and machine learning models. I enjoy turning complex data into reliable, working software.
-    </p>
-
-    <!-- Actions -->
-    <div class="front-actions">
-      <a class="btn btn-primary" href="Amritha_M_Resume.pdf" target="_blank" rel="noopener">
-        <svg class="svg-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-        <span>Resume / CV</span>
-      </a>
-      <a class="btn btn-ghost" href="#contact">
-        <svg class="svg-icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-        <span>Let's chat</span>
-      </a>
-    </div>
-
-    <!-- Direct Social Links -->
-    <div class="front-socials">
-      <a class="front-social-link" href="https://github.com/amrithamanikandan74" target="_blank" rel="noopener" title="GitHub Profile">
-        <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-        <span>github.com/amrithamanikandan74</span>
-      </a>
-      <a class="front-social-link" href="mailto:amritha.manikandan74@gmail.com" title="Direct Email">
-        <svg class="svg-icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-        <span>amritha.manikandan74@gmail.com</span>
-      </a>
-      <span class="front-social-link" title="Location">
-        <svg class="svg-icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-        <span>Palakkad, Kerala</span>
-      </span>
+      <h1 id="hero-name">Amritha <em>M.</em></h1>
+      <p class="role">AI &amp; machine learning developer</p>
+      <p class="intro">I build tools that find answers in documents, show where they came from, and help people decide what to do next.</p>
+      <div class="actions"><a class="btn btn-solid" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="say" href="#contact">Get in touch</a></div>
     </div>
   </section>
 
-  <!-- About Me Section (Immediately follows the front intro) -->
-  <section id="about" class="wrap">
-    <div class="section-head">
-      <h2>About Me</h2>
-    </div>
-    
-    <div class="about-personal-card">
-      <div class="about-intro-greeting">Hi, I'm Amritha.</div>
-      <p class="about-intro-text">
-        I did my <strong>B.Sc in Artificial Intelligence and Machine Learning</strong> from <strong>Sree Saraswathi Thyagaraja College</strong>. I worked as a <strong>Software Engineer Intern in AI at Quanhack Solutions</strong>, where I built AI-powered features across the stack — FastAPI backend, React frontend, and semantic search using PostgreSQL and pgvector.
-      </p>
-      <p class="about-intro-text">
-        Before this, I interned at <strong>Luminar Technolab</strong> as a Data Science Intern, and at <strong>P3D Technologies</strong> as an AI Intern, where I worked on GAN-based image translation.
-      </p>
-      <p class="about-intro-text" style="margin-bottom: 0;">
-        I've built a few end-to-end AI projects too, including a <strong>full-stack RAG pipeline</strong> that extracts structured data from PDFs using LLMs. I'm looking to grow further as an <strong>AI/ML or Gen AI developer</strong>.
-      </p>
-    </div>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section wrap" id="about" aria-labelledby="about-title">
+    <header class="sec-head">
+      
+      <h2 id="about-title">About</h2>
+      <p class="sec-note">A little more about me.</p>
+    </header>
 
     <div class="about-grid">
-      <div class="about-box">
-        <span class="about-box-label">
-          <svg class="svg-icon" style="width:13px; height:13px;" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-          Goal &amp; Focus
-        </span>
-        <h4>AI/ML &amp; Gen AI Developer</h4>
+      <div class="about-text reveal">
+        <p class="lead-2">
+          I&rsquo;m Amritha, an AI and machine learning graduate from Palakkad, Kerala.
+        </p>
         <p>
-          Looking to contribute to production RAG architectures, LLM-powered features, and high-performance backend systems.
+          I finished my B.Sc. in 2025 and have done three internships, one on AI features for a real product, one in data science and one on image models.
+        </p>
+        <p>
+          What I enjoy most is making AI behave well when it is not sure. My document tool shows the page behind every answer. My support assistant sends a question to a person when it is not confident. I want to keep building things like that, where people can see why the system said what it said.
+        </p>
+        <p>
+          I&rsquo;m looking for a junior AI/ML or Gen AI developer role, where I can ship real features with a team and keep learning from people with more experience.
         </p>
       </div>
 
-      <div class="about-box">
-        <span class="about-box-label">
-          <svg class="svg-icon" style="width:13px; height:13px;" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
-          Education
-        </span>
-        <h4>B.Sc. Artificial Intelligence &amp; ML</h4>
-        <div class="about-box-sub">2022 – 2025 · Sree Saraswathi Thyagaraja College</div>
-        <p>
-          Studied Machine Learning, Deep Learning, Computer Vision, Linear Algebra, Statistics, and Database Management Systems (SQL).
-        </p>
-      </div>
-
-      <div class="about-box">
-        <span class="about-box-label">
-          <svg class="svg-icon" style="width:13px; height:13px;" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-          Internship Trajectory
-        </span>
-        <h4>3 Industry Internships</h4>
-        <p>
-          Shipped features across Quanhack Solutions, Luminar Technolab, and P3D Technologies — covering APIs, vector search, and model inference.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Experience Section -->
-  <section id="experience" class="wrap">
-    <div class="section-head">
-      <h2>Professional Experience</h2>
-      <span class="meta">3 internships</span>
-    </div>
-    
-    <div class="timeline-list">
-      <!-- Item 1 -->
-      <div class="timeline-item">
-        <div class="when">Mar 2026<br>— Sep 2026</div>
-        <div class="timeline-content">
-          <h3>Software Engineer Intern in AI</h3>
-          <span class="role-org">Quanhack Solutions,Kochi</span>
-          <ul>
-            <li>Building AI-powered features end-to-end across the stack — from FastAPI backend routes and database schema changes to React frontend UI — for a production WhatsApp-based business platform.</li>
-            <li>Engineering semantic search and LLM-based intelligent response features using pgvector and PostgreSQL, with Elasticsearch for high-performance document indexing and querying.</li>
-            <li>Containerizing services with Docker and building APIs for structured and unstructured data processing pipelines.</li>
-          </ul>
+      <div class="about-side reveal">
+        <div class="side-block">
+          <h3 class="label">Education</h3>
+          <p class="side-main">B.Sc. in Artificial Intelligence and Machine Learning</p>
+          <p class="side-sub">Sree Saraswathi Thyagaraja College, Pollachi</p>
+          <p class="side-sub">2022 to 2025 &middot; CGPA 7.1 / 10</p>
+          <p class="side-sub">Courses included Internet of Things (IoT), Computer Vision, Machine Learning, Deep Learning, Artificial Intelligence (AI), Data Structures, and Database Management Systems.</p>
         </div>
-      </div>
-
-      <!-- Item 2 -->
-      <div class="timeline-item">
-        <div class="when">Jun 2025<br>— Feb 2026</div>
-        <div class="timeline-content">
-          <h3>Data Science Intern</h3>
-          <span class="role-org">Luminar Technolab, Kochi</span>
-          <ul>
-            <li>Cleaned and analyzed datasets in Python (Pandas, NumPy) as part of hands-on ML mini-projects, addressing missing values, outliers, and inconsistent formatting.</li>
-            <li>Designed interactive Power BI dashboards translating raw data into business-ready visual insights.</li>
-            <li>Wrote SQL queries for data extraction, joins, and transformation to support reporting use cases.</li>
-            <li>Practiced core Machine Learning, Deep Learning, and Generative AI concepts through hands-on project work.</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- Item 3 -->
-      <div class="timeline-item">
-        <div class="when">Dec 2024<br>— Apr 2025</div>
-        <div class="timeline-content">
-          <h3>AI Intern</h3>
-          <span class="role-org">P3D Technologies Pvt. Ltd,Chennai</span>
-          <ul>
-            <li>Implemented SAR-to-EO image translation using Pix2Pix GAN architecture, achieving visually accurate output.</li>
-            <li>Preprocessed geospatial datasets using Google Earth Engine, and applied data augmentation techniques to reduce overfitting and produce more visually consistent model outputs.</li>
+        <div class="side-block">
+          <h3 class="label">Certifications</h3>
+          <ul class="cert-list">
+            <li><span>Machine Learning with Python</span><em>E&amp;ICT Academy, IIT Kanpur</em></li>
+            <li><span>Database Management System</span><em>NPTEL</em></li>
+            <li><span>Basics of Embedded Systems and Robotics</span><em>IIT Bombay</em></li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Projects Section -->
-  <section id="projects" class="wrap">
-    <div class="section-head">
-      <h2>Featured Projects</h2>
-    </div>
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="section wrap" id="experience" aria-labelledby="exp-title">
+    <header class="sec-head">
+      
+      <h2 id="exp-title">Experience</h2>
+      <p class="sec-note">Three internships over about eighteen months. Each one taught me something different.</p>
+    </header>
 
-    <div class="filter-tabs">
-      <button class="filter-btn active" data-filter="all">All Builds (3)</button>
-      <button class="filter-btn" data-filter="rag">AI &amp; RAG</button>
-      <button class="filter-btn" data-filter="ml">Data Science &amp; ML</button>
-      <button class="filter-btn" data-filter="fullstack">Full Stack &amp; APIs</button>
-    </div>
-
-    <div class="projects-grid">
-      <!-- Project 1: DocXtract -->
-      <div class="project-card project" data-category="rag">
-        <div>
-          <div class="project-card-header">
-            <span class="project-badge">01 // RAG &amp; Document Extraction</span>
-            <div class="project-links">
-              <a class="git-link-btn" href="https://pdfextractor-eta.vercel.app" target="_blank" rel="noopener" title="View Live Demo">
-                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-              <a class="git-link-btn" href="https://github.com/amrithamanikandan74/pdf-extractor" target="_blank" rel="noopener" title="View Code on GitHub">
-                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-card-title">DocXtract</h3>
-          <p class="project-card-desc">
-            A tool that turns messy PDFs into clean, structured data. Tell it what fields you're looking for, and it reads through the document, fills them in, and points back to exactly where each answer came from. Two different search engines run behind the scenes, so results can be checked against each other for accuracy.
-          </p>
-        </div>
-        <div class="project-card-tech">
-          <span class="tag highlight">FastAPI</span>
-          <span class="tag">pgvector</span>
-          <span class="tag">Elasticsearch</span>
-          <span class="tag">React</span>
-          <span class="tag">Docker Compose</span>
-        </div>
+    <article class="job reveal">
+      <p class="job-when">Mar 2026<br>to Sep 2026</p>
+      <div class="job-main">
+        <h3>Software Engineer Intern in AI</h3>
+        <p class="job-org">QuAnHack Solutions, Kochi</p>
+        <ul>
+          <li>I built AI features across the stack, from FastAPI routes and database changes to the React screens people used.</li>
+          <li>I added search that understands meaning, using pgvector and PostgreSQL, and answers written by an LLM. I used Elasticsearch to index documents and find them fast.</li>
+          <li>I packaged services with Docker and wrote APIs that handle both structured and unstructured data.</li>
+        </ul>
       </div>
+      <p class="job-tools"><span class="label">Used</span>FastAPI, React, PostgreSQL, pgvector, Elasticsearch, Docker</p>
+    </article>
 
-      <!-- Project 2 -->
-      <div class="project-card project" data-category="rag">
-        <div>
-          <div class="project-card-header">
-            <span class="project-badge">02 // AI Customer Support</span>
-            <div class="project-links">
-              <a class="git-link-btn" href="https://github.com/amrithamanikandan74/customer_support_resolution_agent.git" target="_blank" rel="noopener" title="View Code on GitHub">
-                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-card-title">ResolveAI</h3>
-          <p class="project-card-desc">
-            A support assistant that knows when to answer and when to hand off. It only responds once it's genuinely confident the answer is right; otherwise, the conversation goes to a human, along with a ticket number, instead of a guess. Along the way, it reads the customer's tone, replies in their language, and streams its answer as it's written.
-          </p>
-        </div>
-        <div class="project-card-tech">
-          <span class="tag highlight">FastAPI</span>
-          <span class="tag">ChromaDB</span>
-          <span class="tag">Gemini</span>
-          <span class="tag">React</span>
-          <span class="tag">Scikit-learn</span>
-        </div>
+    <article class="job reveal">
+      <p class="job-when">Jun 2025<br>to Feb 2026</p>
+      <div class="job-main">
+        <h3>Data Science Intern</h3>
+        <p class="job-org">Luminar Technolab, Kochi</p>
+        <ul>
+          <li>I cleaned real datasets with Pandas and NumPy. I fixed missing values, outliers and messy formats.</li>
+          <li>I made Power BI dashboards that turned raw tables into charts a manager could read at a glance.</li>
+          <li>I wrote SQL to pull data, join tables and reshape it for reports.</li>
+          <li>I learned machine learning, deep learning and Generative AI by building small projects with each.</li>
+        </ul>
       </div>
+      <p class="job-tools"><span class="label">Used</span>Python, Pandas, NumPy, SQL, Power BI, machine learning, deep learning, artificial intelligence (AI), and retrieval-augmented generation (RAG)</p>
+    </article>
 
-      <!-- Project 3 -->
-      <div class="project-card project" data-category="ml">
-        <div>
-          <div class="project-card-header">
-            <span class="project-badge">03 // Full-Stack HR Analytics</span>
-            <div class="project-links">
-              <a class="git-link-btn" href="https://hr-attrition-app.vercel.app" target="_blank" rel="noopener" title="View Live Demo">
-                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-              </a>
-              <a class="git-link-btn" href="https://github.com/amrithamanikandan74/HR-attrition-app" target="_blank" rel="noopener" title="View Code on GitHub">
-                <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-              </a>
-            </div>
-          </div>
-          <h3 class="project-card-title">AttriSense</h3>
-          <p class="project-card-desc">
-            An HR analytics tool that flags which employees are likely to leave before it happens. A prediction model turns everyday workforce data into a simple risk score per employee, and a companion dashboard breaks that risk down by department, role, and other factors HR teams track day to day.
-          </p>
-        </div>
-        <div class="project-card-tech">
-          <span class="tag">FastAPI</span>
-          <span class="tag">React</span>
-          <span class="tag">XGBoost</span>
-          <span class="tag">SMOTE</span>
-          <span class="tag">Recharts</span>
-          <span class="tag">Pandas</span>
-        </div>
+    <article class="job reveal">
+      <p class="job-when">Dec 2024<br>to Apr 2025</p>
+      <div class="job-main">
+        <h3>AI Intern</h3>
+        <p class="job-org">P3D Technologies, Chennai</p>
+        <ul>
+          <li>I used a Pix2Pix GAN to turn radar satellite images (SAR) into normal-looking optical images (EO).</li>
+          <li>I prepared the map data in Google Earth Engine. I also used data augmentation so the model overfit less and its pictures looked more consistent.</li>
+        </ul>
       </div>
-    </div>
+      <p class="job-tools"><span class="label">Used</span>Pix2Pix GAN, Google Earth Engine, data augmentation</p>
+    </article>
   </section>
 
-  <!-- Skills & Certifications Section -->
-  <section id="skills" class="wrap">
-    <div class="section-head">
-      <h2>Technical Skills &amp; Certifications</h2>
-    </div>
+  <!-- ============ WORK ============ -->
+  <section class="section wrap" id="work" aria-labelledby="work-title">
+    <header class="sec-head">
+      
+      <h2 id="work-title">Selected work</h2>
+      <p class="sec-note">Explore the demos or look under the hood.</p>
+    </header>
 
-    <div class="filter-tabs">
-      <button class="filter-btn active" data-filter="all">All Skills</button>
-      <button class="filter-btn" data-filter="ai">AI, LangGraph &amp; Machine Learning</button>
-      <button class="filter-btn" data-filter="ds">Data Analysis &amp; Visualization</button>
-      <button class="filter-btn" data-filter="frameworks">Frameworks &amp; Technologies</button>
-    </div>
-
-    <div class="skills-grid">
-      <!-- Category 1: Machine Learning & AI (incl. LangGraph) -->
-      <div class="skill-card" data-category="ai">
-        <div class="skill-card-head">
-          <h3>AI, LangGraph &amp; Machine Learning</h3>
-          <span style="font-family:var(--font-mono); font-size:0.72rem; color:var(--accent-blue); font-weight:600;">Core Specialty</span>
-        </div>
-        <p>Experience with LangGraph for agentic workflows, production RAG pipelines, vector search, and deep learning models.</p>
-        <div class="tag-row">
-          <span class="tag highlight">LangGraph</span>
-          <span class="tag highlight">RAG</span>
-          <span class="tag">pgvector</span>
-          <span class="tag">FAISS</span>
-          <span class="tag">LLMs</span>
-          <span class="tag">Prompt Engineering</span>
-          <span class="tag">Generative AI</span>
-          <span class="tag">Deep Learning</span>
-          <span class="tag">Transfer Learning</span>
-          <span class="tag">TensorFlow / Keras</span>
-          <span class="tag">OpenCV</span>
-        </div>
+    <!-- Project 1 -->
+    <article class="project reveal">
+      <div class="project-index">
+        
+        <span class="label">Documents and search</span>
       </div>
 
-      <!-- Category 2: Data Analysis & Visualization -->
-      <div class="skill-card" data-category="ds">
-        <div class="skill-card-head">
-          <h3>Data Analysis &amp; Visualization</h3>
-        </div>
-        <p>Data wrangling, statistical analysis, executive reporting, and exploratory insights.</p>
-        <div class="tag-row">
-          <span class="tag">Python</span>
-          <span class="tag">SQL</span>
-          <span class="tag">Pandas</span>
-          <span class="tag">NumPy</span>
-          <span class="tag">Power BI</span>
-          <span class="tag">Matplotlib</span>
-          <span class="tag">Seaborn</span>
-        </div>
-      </div>
-
-      <!-- Category 3: Frameworks & Technologies -->
-      <div class="skill-card" data-category="frameworks">
-        <div class="skill-card-head">
-          <h3>Frameworks &amp; Technologies</h3>
-        </div>
-        <p>Production API development, database schemas, search indexing, and containerized microservices.</p>
-        <div class="tag-row">
-          <span class="tag">FastAPI</span>
-          <span class="tag">PostgreSQL</span>
-          <span class="tag">Elasticsearch</span>
-          <span class="tag">Docker</span>
-          <span class="tag">REST APIs</span>
-          <span class="tag">Flask</span>
-          <span class="tag">React</span>
-          <span class="tag">Git / GitHub</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Certifications Block (EXACTLY from Amritha's Resume) -->
-    <div class="certs-container">
-      <h3>Certifications</h3>
-      <div class="certs-grid">
-        <div class="cert-item">
-          <h4>Database Management System</h4>
-          <span>NPTEL</span>
-        </div>
-        <div class="cert-item">
-          <h4>Machine Learning with Python</h4>
-          <span>E&amp;ICT Academy, IIT Kanpur</span>
-        </div>
-        <div class="cert-item">
-          <h4>Basics of Embedded Systems and Robotics</h4>
-          <span>IIT Bombay</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact" class="wrap">
-    <div class="section-head">
-      <h2>Contact</h2>
-    </div>
-
-    <div class="contact-grid">
-      <div class="contact-left">
-        <h3>Get in touch</h3>
+      <div class="project-text">
+        <h3>DocXtract</h3>
+        <p class="project-line">Turns messy PDFs into clean, structured data, and shows exactly where each answer came from.</p>
+        <details open><summary>Implementation notes</summary>
         <p>
-          Based in <strong>Palakkad, Kerala</strong> (India, GMT+5:30) and open to <strong>Data Science, AI/ML, and Gen AI developer roles</strong> — remote or relocating.
+          You tell it which fields you want, such as a start date or a notice period. It reads the document, fills in each field and gives a confidence score. It also points to the page the answer was found on, so a person can check it in seconds.
         </p>
+        <p>
+          Two different search methods run behind the scenes. One looks for meaning and the other looks for keywords. You can run both on the same file and compare the results side by side.
+        </p>
+        <ul class="plain-list">
+          <li>Built with FastAPI and React, and packaged with Docker Compose.</li>
+          <li>Protected with API keys and rate limits. Long files are processed in the background.</li>
+        </ul>
+        </details><p class="stack"><span class="label">Stack</span> FastAPI / React / pgvector / Elasticsearch / Docker Compose</p>
+        <p class="links">
+          <a href="https://pdfextractor-eta.vercel.app" target="_blank" rel="noopener">Live demo <span aria-hidden="true">&rarr;</span></a>
+          <a href="https://github.com/amrithamanikandan74/pdf-extractor" target="_blank" rel="noopener">Source code <span aria-hidden="true">&rarr;</span></a>
+        </p>
+      </div>
 
-        <div class="contact-info-list">
-          <a class="contact-info-item" href="mailto:amritha.manikandan74@gmail.com">
-            <div class="contact-info-icon">
-              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            </div>
-            <div class="contact-info-text">
-              <span class="contact-info-label">Email</span>
-              <span class="contact-info-val">amritha.manikandan74@gmail.com</span>
-            </div>
-          </a>
-
-          <a class="contact-info-item" href="tel:+917034203564">
-            <div class="contact-info-icon">
-              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-            </div>
-            <div class="contact-info-text">
-              <span class="contact-info-label">Phone</span>
-              <span class="contact-info-val">+91 70342 03564</span>
-            </div>
-          </a>
-
-          <div class="contact-info-item">
-            <div class="contact-info-icon">
-              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-            </div>
-            <div class="contact-info-text">
-              <span class="contact-info-label">Location</span>
-              <span class="contact-info-val">Palakkad, Kerala, India</span>
-            </div>
-          </div>
-
-          <a class="contact-info-item" href="https://github.com/amrithamanikandan74" target="_blank" rel="noopener">
-            <div class="contact-info-icon">
-              <svg class="svg-icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-            </div>
-            <div class="contact-info-text">
-              <span class="contact-info-label">GitHub</span>
-              <span class="contact-info-val">github.com/amrithamanikandan74</span>
-            </div>
-          </a>
+      <figure class="specimen" aria-label="Example of DocXtract output">
+        <div class="spec-head">
+          <span class="label">Sample run</span>
+          <span class="label spec-tag">Example only</span>
         </div>
+
+        <div class="doc" aria-label="Excerpt from a contract">
+          <p class="doc-title">Supply agreement</p>
+          <p class="doc-line" data-src="start"><span class="doc-page">p. 4</span><span class="doc-text">This agreement begins on 1 March 2026.</span></p>
+          <p class="doc-line" data-src="term"><span class="doc-page">p. 4</span><span class="doc-text">It continues for 24 months unless ended earlier.</span></p>
+          <p class="doc-line" data-src="notice"><span class="doc-page">p. 7</span><span class="doc-text">Either side may end it with 60 days written notice.</span></p>
+        </div>
+
+        <table class="extract">
+          <caption class="visually-hidden">Fields found in the document</caption>
+          <thead>
+            <tr><th scope="col">Field</th><th scope="col">Found</th><th scope="col">Page</th><th scope="col">Confidence</th></tr>
+          </thead>
+          <tbody>
+            <tr data-ref="start" tabindex="0">
+              <th scope="row">Start date</th><td>1 March 2026</td><td>4</td>
+              <td><span class="meter" role="img" aria-label="0.97 out of 1"><i style="--v:97%"></i></span><span class="num">0.97</span></td>
+            </tr>
+            <tr data-ref="term" tabindex="0">
+              <th scope="row">Term</th><td>24 months</td><td>4</td>
+              <td><span class="meter" role="img" aria-label="0.94 out of 1"><i style="--v:94%"></i></span><span class="num">0.94</span></td>
+            </tr>
+            <tr data-ref="notice" tabindex="0" class="is-low">
+              <th scope="row">Notice</th><td>60 days</td><td>7</td>
+              <td><span class="meter" role="img" aria-label="0.81 out of 1"><i style="--v:81%"></i></span><span class="num">0.81</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <figcaption class="spec-cap">Hover or tap a row to see the sentence it came from. The lower score is marked so a person looks at it first.</figcaption>
+      </figure>
+    </article>
+
+    <!-- Project 2 -->
+    <article class="project reveal">
+      <div class="project-index">
+        
+        <span class="label">Customer support</span>
       </div>
 
-      <div>
-        <form class="form-box" id="contact-form" action="https://formsubmit.co/amritha.manikandan74@gmail.com" method="POST">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="hidden" name="_template" value="table">
-          <input type="hidden" name="_subject" value="New Portfolio Message from Amritha's Website">
-          
-          <div class="form-box-title">
-            <svg class="svg-icon" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            <span>Send a message</span>
-          </div>
-
-          <label for="name">Your Name</label>
-          <input type="text" id="name" name="name" placeholder="Name" required>
-
-          <label for="from-email">Your Email</label>
-          <input type="email" id="from-email" name="email" placeholder="you@company.com" required>
-
-          <label for="message">Message</label>
-          <textarea id="message" name="message" rows="4" placeholder="Type your message here..." required></textarea>
-
-          <button type="submit">
-            <span>Send Message</span>
-            <svg class="svg-icon" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-          </button>
-        </form>
+      <div class="project-text">
+        <h3>ResolveAI</h3>
+        <p class="project-line">A support assistant that knows when to answer and when to hand over to a person.</p>
+        <details open><summary>Implementation notes</summary>
+        <p>
+          It only replies when it is truly confident. Before any answer goes out, three checks must pass: the confidence score, how closely the answer matches the help articles, and a list of keywords that should always go to a human.
+        </p>
+        <p>
+          If any check fails, a person takes over and the customer gets a ticket number. Nobody gets a wrong answer just because the assistant wanted to sound helpful.
+        </p>
+        <ul class="plain-list">
+          <li>Sorts each question by intent, then searches a 28-article help centre for the answer.</li>
+          <li>Uses Google Gemini to write the reply in the customer&rsquo;s language and tone, and streams it word by word.</li>
+        </ul>
+        </details><p class="stack"><span class="label">Stack</span> FastAPI / React / ChromaDB / Sentence-Transformers / Gemini / scikit-learn</p>
+        <p class="links">
+          <a href="https://github.com/amrithamanikandan74/customer_support_resolution_agent" target="_blank" rel="noopener">Source code <span aria-hidden="true">&rarr;</span></a>
+        </p>
       </div>
+
+      <figure class="specimen" aria-label="Try the ResolveAI checks" data-sim>
+        <div class="spec-head">
+          <span class="label">Try it</span>
+          <span class="label spec-tag">Example only</span>
+        </div>
+
+        <div class="sim-switch" role="group" aria-label="Choose a customer question">
+          <button type="button" data-case="clear" aria-pressed="true">Clear question</button>
+          <button type="button" data-case="unclear" aria-pressed="false">Unclear question</button>
+        </div>
+
+        <p class="sim-q" id="sim-q">&ldquo;How do I reset my password?&rdquo;</p>
+
+        <ol class="gates" aria-live="polite">
+          <li class="gate" data-gate="confidence">
+            <span class="gate-name">Confidence score</span>
+            <span class="gate-state">Pass</span>
+          </li>
+          <li class="gate" data-gate="similarity">
+            <span class="gate-name">Matches a help article</span>
+            <span class="gate-state">Pass</span>
+          </li>
+          <li class="gate" data-gate="keywords">
+            <span class="gate-name">No risky keywords</span>
+            <span class="gate-state">Pass</span>
+          </li>
+        </ol>
+
+        <div class="outcome" id="sim-out" aria-live="polite">
+          <span class="label">Result</span>
+          <p id="sim-out-text">Answer sent. It is written in the customer&rsquo;s language and appears word by word.</p>
+        </div>
+        <figcaption class="spec-cap">The real assistant runs these checks on every question.</figcaption>
+      </figure>
+    </article>
+
+    <!-- Project 3 -->
+    <article class="project reveal">
+      <div class="project-index">
+        
+        <span class="label">Machine learning</span>
+      </div>
+
+      <div class="project-text">
+        <h3>AttriSense</h3>
+        <p class="project-line">Shows which employees may leave before they do.</p>
+        <details open><summary>Implementation notes</summary>
+        <p>
+          A prediction model turns everyday HR data into a simple risk score for each employee. A dashboard next to it breaks that risk down by department, job role and other things HR teams already track.
+        </p>
+        <p>
+          Very few employees leave in any one year, so the data is lopsided. I used SMOTE to balance it before training, which helped the model catch the people who really are at risk.
+        </p>
+        <ul class="plain-list">
+          <li>A feature-importance view shows which factors push the risk up, so the score is not a black box.</li>
+          <li>The dashboard is built with React and Recharts, on top of a FastAPI service.</li>
+        </ul>
+        </details><p class="stack"><span class="label">Stack</span> FastAPI / React / XGBoost / SMOTE / Recharts / Pandas</p>
+        <p class="links">
+          <a href="https://hr-attrition-app.vercel.app" target="_blank" rel="noopener">Live demo <span aria-hidden="true">&rarr;</span></a>
+          <a href="https://github.com/amrithamanikandan74/HR-attrition-app" target="_blank" rel="noopener">Source code <span aria-hidden="true">&rarr;</span></a>
+        </p>
+      </div>
+
+      <figure class="specimen" aria-label="AttriSense model results">
+        <div class="spec-head">
+          <span class="label">Model results</span>
+          <span class="label spec-tag">On held-out test data</span>
+        </div>
+
+        <div class="stat">
+          <p class="stat-big">92<small>%</small></p>
+          <p class="stat-name">Test accuracy</p>
+          <span class="meter meter-wide" role="img" aria-label="92 percent"><i style="--v:92%"></i></span>
+        </div>
+        <div class="stat">
+          <p class="stat-big">0.97</p>
+          <p class="stat-name">Precision on employees at risk</p>
+          <span class="meter meter-wide" role="img" aria-label="0.97 out of 1"><i style="--v:97%"></i></span>
+        </div>
+        <figcaption class="spec-cap">Precision of 0.97 means that when the model says someone is at risk, it is right almost every time.</figcaption>
+      </figure>
+    </article>
+  </section>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="section wrap" id="skills" aria-labelledby="skills-title">
+    <header class="sec-head">
+      
+      <h2 id="skills-title">Skills</h2>
+      <p class="sec-note">The tools I have actually used in projects and internships.</p>
+    </header>
+
+    <dl class="index">
+      <div class="index-row reveal">
+        <dt>Building with AI</dt>
+        <dd>
+          <p>Large language models, Generative AI, RAG pipelines, prompt engineering, semantic search, LangGraph.</p>
+          <p class="index-tools">pgvector / FAISS / ChromaDB / Sentence-Transformers / Gemini API</p>
+        </dd>
+      </div>
+      <div class="index-row reveal">
+        <dt>Machine learning</dt>
+        <dd>
+          <p>Machine learning, deep learning, transfer learning, GANs, computer vision.</p>
+          <p class="index-tools">scikit-learn / XGBoost / TensorFlow and Keras / OpenCV</p>
+        </dd>
+      </div>
+      <div class="index-row reveal">
+        <dt>Data</dt>
+        <dd>
+          <p>Cleaning data, exploring it, and showing it clearly.</p>
+          <p class="index-tools">Python / SQL / Pandas / NumPy / Matplotlib / Seaborn / Power BI</p>
+        </dd>
+      </div>
+      <div class="index-row reveal">
+        <dt>Backend and tools</dt>
+        <dd>
+          <p>REST APIs, databases, search indexing, containers, and the screens people use.</p>
+          <p class="index-tools">FastAPI / Flask / PostgreSQL / Elasticsearch / Docker / React / Git and GitHub</p>
+        </dd>
+      </div>
+    </dl>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
+    <header class="sec-head">
+      
+      <h2 id="contact-title">Contact</h2>
+      <p class="sec-note">If you have a role that fits, I would love to hear about it.</p>
+    </header>
+
+    <div class="contact-main reveal">
+      <p class="contact-lead">The easiest way to reach me is by email.</p>
+      <a class="contact-mail" href="mailto:amritha.manikandan74@gmail.com">amritha.manikandan74<wbr>@gmail.com</a>
+      <button class="copy-btn" type="button" id="copy-btn">Copy email address</button>
+      <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
     </div>
+
+    <ul class="contact-list reveal">
+      <li><span class="label">LinkedIn</span><a href="https://www.linkedin.com/in/amritha-manikandan" target="_blank" rel="noopener">linkedin.com/in/amritha-manikandan</a></li>
+      <li><span class="label">GitHub</span><a href="https://github.com/amrithamanikandan74" target="_blank" rel="noopener">github.com/amrithamanikandan74</a></li>
+      <li><span class="label">Phone</span><a href="tel:+917034203564">+91 70342 03564</a></li>
+      <li><span class="label">Resume</span><a href="Amritha_M_Resume.pdf" target="_blank" rel="noopener">Download as PDF</a></li>
+    </ul>
   </section>
 </main>
 
-<footer class="site">
-  <div class="wrap">
-    <span>Amritha M &nbsp;·&nbsp; amritha.manikandan74@gmail.com &nbsp;·&nbsp; Palakkad, Kerala</span>
-    <span><a href="#about">Back to top ↑</a></span>
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p>&copy; 2026 Amritha M.</p>
+    <a href="#top">Back to top <span aria-hidden="true">&uarr;</span></a>
   </div>
 </footer>
 
-<script src="script.js"></script>
+<script src="main.js"></script>
+<script src="breeze.js"></script>
 </body>
 </html>
